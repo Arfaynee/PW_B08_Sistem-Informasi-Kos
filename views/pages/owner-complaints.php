@@ -1,0 +1,9 @@
+<?php
+use KosHub\Core\Auth;
+use KosHub\Models\Keluhan;
+
+$complaints = (new Keluhan($pdo))->forOwner(Auth::id());
+?>
+<section class="page-heading"><div><span class="eyebrow">LAYANAN PENGHUNI</span><h1>Keluhan Penghuni</h1><p>Baca keluhan dan perbarui status penanganan setelah ditindaklanjuti.</p></div></section>
+<section class="panel section-panel"><div class="section-heading"><div><h2>Daftar Keluhan</h2><p><?= count($complaints) ?> keluhan tercatat.</p></div></div>
+<?php if (!$complaints): ?><div class="empty-state">Belum ada keluhan yang diajukan penghuni.</div><?php else: ?><div class="complaint-list"><?php foreach ($complaints as $c): ?><article class="complaint-card"><div class="complaint-head"><div><span class="complaint-id">#KEL-<?= (int)$c['id_keluhan'] ?> · <?= e($c['tanggal']) ?></span><h3><?= e($c['nama_penghuni']) ?> <small>· <?= e($c['nama_kos']) ?><?= $c['nomor_kamar'] ? ' / ' . e($c['nomor_kamar']) : '' ?></small></h3></div><?= status_badge($c['status']) ?></div><p><?= nl2br(e($c['isi_keluhan'])) ?></p><div class="complaint-bottom"><span>Kontak penghuni: <?= e($c['no_hp']) ?></span><form method="post" class="status-form"><?= csrf_field() ?><input type="hidden" name="action" value="update-complaint"><input type="hidden" name="return_page" value="owner-complaints"><input type="hidden" name="id_keluhan" value="<?= (int)$c['id_keluhan'] ?>"><select name="status"><option value="Baru" <?= $c['status']==='Baru'?'selected':'' ?>>Baru</option><option value="Diproses" <?= $c['status']==='Diproses'?'selected':'' ?>>Diproses</option><option value="Selesai" <?= $c['status']==='Selesai'?'selected':'' ?>>Selesai</option></select><button class="button button-secondary button-xs">Perbarui Status</button></form></div></article><?php endforeach; ?></div><?php endif; ?></section>
