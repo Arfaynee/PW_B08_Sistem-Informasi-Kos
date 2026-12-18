@@ -1,0 +1,16 @@
+KOSHUB - SISTEM INFORMASI MANAJEMEN KOS (UAS Pemrograman Web - Kelompok 8 - 2025B)
+
+Cara menjalankan:
+1. Ekstrak folder Website_Sistem_Informasi_Kos ke C:\xampp\htdocs.
+2. Jalankan Apache dan MySQL pada XAMPP.
+3. Buka phpMyAdmin > Import, pilih database/db_sistem_informasi_kos_export.sql, klik Go/Kirim.
+4. Buka http://localhost/Website_Sistem_Informasi_Kos/
+
+Folder vendor/ (autoloader Composer) sudah disertakan.
+Jika terhapus, jalankan "composer install" di folder project.
+
+Teknologi: HTML, CSS murni, JavaScript murni, PHP 8.1+ native dengan class (namespace KosHub\)
+yang dimuat oleh autoloader Composer (PSR-4), MySQL/MariaDB dengan PDO. Tanpa framework PHP.
+
+Akun demo: admin/admin123, pemilik1/password123, penghuni1/password123.
+Penjelasan lengkap ada di README.md.
