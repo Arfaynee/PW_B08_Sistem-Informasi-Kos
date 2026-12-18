@@ -1,0 +1,5 @@
+# Foto yang diunggah pemilik saat uji coba tidak perlu masuk repositori
+assets/uploads/kos/*
+!assets/uploads/kos/.htaccess
+!assets/uploads/kos/index.html
+# vendor/ SENGAJA tidak diabaikan agar project langsung bisa dijalankan tanpa composer install
