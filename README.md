@@ -1,7 +1,5 @@
 <div align="center">
 
-![KosHub](dokumen/Social_Preview_GitHub_KosHub_1280x640.png)
-
 # KosHub — Sistem Informasi Manajemen Kos Berbasis Web
 
 **Tugas Ujian Akhir Semester (UAS) Pemrograman Web**
@@ -24,7 +22,7 @@ Sistem ini dibangun dengan **HTML, CSS, JavaScript, dan PHP berbasis class yang 
 
 | | |
 |---|---|
-| Video presentasi (YouTube) | [TEMPEL LINK YOUTUBE DI SINI] |
+| Video presentasi (YouTube) | [https://youtu.be/CBLYQAyq1Zw?is=5XybgIeTowwfPUsT] |
 | Laporan UAS | [`dokumen/PW_B08_Sistem-Informasi-Kos.pdf`](dokumen/PW_B08_Sistem-Informasi-Kos.pdf) |
 | Repository | https://github.com/Arfaynee/Website-Sistem-Informasi-Kos |
 
@@ -143,16 +141,6 @@ Skrip alternatif `database/db_sistem_informasi_kos.sql` aman dijalankan pada dat
 4. Login sebagai penghuni: dashboard menampilkan **Kamar Saya**. Kirim keluhan dari menu *Keluhan*.
 5. Login pemilik: ubah status keluhan menjadi **Diproses** lalu **Selesai**.
 6. Login **`admin`**: pantau ringkasan, kelola pengguna, dan lihat data kos.
-
-## Perancangan Sistem
-
-| Use Case Diagram | Activity Diagram |
-|---|---|
-| ![Use Case](dokumen/bagan/1_Use_Case_Diagram.png) | ![Activity](dokumen/bagan/2_Activity_Diagram.png) |
-
-| Sequence Diagram | Class Diagram |
-|---|---|
-| ![Sequence](dokumen/bagan/3_Sequence_Diagram.png) | ![Class](dokumen/bagan/4_Class_Diagram.png) |
 
 **Entity Relationship Diagram**
 
