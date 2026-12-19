@@ -22,7 +22,7 @@ Sistem ini dibangun dengan **HTML, CSS, JavaScript, dan PHP berbasis class yang 
 
 | | |
 |---|---|
-| Video presentasi (YouTube) | [https://youtu.be/CBLYQAyq1Zw?is=5XybgIeTowwfPUsT] |
+| Video presentasi (YouTube) | https://youtu.be/CBLYQAyq1Zw?is=5XybgIeTowwfPUsT |
 | Laporan UAS | [`dokumen/PW_B08_Sistem-Informasi-Kos.pdf`](dokumen/PW_B08_Sistem-Informasi-Kos.pdf) |
 | Repository | https://github.com/Arfaynee/Website-Sistem-Informasi-Kos |
 
