@@ -142,10 +142,6 @@ Skrip alternatif `database/db_sistem_informasi_kos.sql` aman dijalankan pada dat
 5. Login pemilik: ubah status keluhan menjadi **Diproses** lalu **Selesai**.
 6. Login **`admin`**: pantau ringkasan, kelola pengguna, dan lihat data kos.
 
-**Entity Relationship Diagram**
-
-![ERD](dokumen/bagan/5_ERD.png)
-
 ## Basis Data
 
 Enam tabel: `admin`, `pemilik_kos`, `kos`, `kamar`, `penghuni`, dan `keluhan`.
